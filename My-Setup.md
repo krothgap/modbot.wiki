@@ -1,0 +1,2 @@
+### Programming language: [Ruby](https://www.ruby-lang.org/en/)
+Ruby is a coolio little language that I find both readable and accessible for less experienced programmers. I figure it's a good language to stream with because it's more intuitive to novice/non-programmers and I happen to like it better than [Python](https://www.python.org/) (which is also a coolio intuitive language, you should check it out!).
